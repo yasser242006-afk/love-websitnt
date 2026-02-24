@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ڪله عشان عيونڪ</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/jpg" href="jjj.jpg">
+
+</head>
+<body>
+
+<!-- Login Screen -->
+<div class="login-screen" id="loginBox">
+    <div class="login-card">
+        <h2>أحلي أماني في الدنيا</h2>
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="checkPassword()">Ok</button>
+        <p id="error"></p>
+    </div>
+</div>
+
+<!-- Main Website -->
+<div class="main-site" id="mainSite">
+
+    <div class="stars"></div>
+
+    <div class="content">
+        <h1>Amany</h1>
+
+        <!-- SVG Heart -->
+        <svg viewBox="0 0 32 29.6" class="heart">
+            <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4
+            c0,9.4,16,21.2,16,21.2s16-11.8,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+        </svg>
+
+        <!-- Love Timer -->
+        <div class="counter">
+            <h3>من يوم معرفتڪ </h3>
+            <p id="loveTimer"></p>
+        </div>
+
+        <!-- Love Button -->
+        <button class="love-btn" onclick="showMessage()">دوسي علي قلبي براحه💌</button>
+
+        <!-- Love Message -->
+        <div class="message-box" id="loveMessage">
+            <p id="typedText"></p>
+        </div>
+
+        <!-- Romantic Song Player -->
+        <div class="music-player" id="musicPlayer">
+            <p>Our Song 🎵</p>
+            <audio controls>
+                <source src="song.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div> 
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

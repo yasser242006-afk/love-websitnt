@@ -1,0 +1,468 @@
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    color:white;
+    padding:20px 0;
+}
+
+/* ===== Login Screen ===== */
+.login-screen{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.85);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:10;
+}
+
+.login-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    width:320px;
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
+    transition:0.5s;
+}
+
+.login-card h2{
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.login-card input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    margin-bottom:15px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    text-align:center;
+    transition:0.3s;
+}
+
+.login-card input:focus{
+    background:rgba(255,255,255,0.25);
+}
+
+.login-card input::placeholder{
+    color:#ddd;
+}
+
+.login-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background: linear-gradient(45deg,#ff6a88,#ff99ac);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-card button:hover{
+    transform:scale(1.05);
+}
+
+#error{
+    margin-top:10px;
+    color:#ff8080;
+}
+
+/* ===== Main Site ===== */
+.main-site{
+    display:none;
+    width:100%;
+    min-height:100vh;
+    position:relative;
+    padding:20px;
+}
+
+.content{
+    position:relative;
+    text-align:center;
+    z-index:2;
+    max-width:800px;
+    margin:auto;
+}
+
+.content h1{
+    font-size:32px;
+    margin-bottom:20px;
+    letter-spacing:2px;
+}
+
+/* ===== SVG Heart ===== */
+.heart{
+    width:150px;
+    fill:#ff4d6d;
+    animation: pulse 1.5s infinite;
+    margin:20px auto;
+    display:block;
+    filter: drop-shadow(0 0 15px #ff4d6d);
+}
+
+@keyframes pulse{
+    0%{ transform:scale(1); }
+    50%{ transform:scale(1.15); }
+    100%{ transform:scale(1); }
+}
+
+/* ===== Counter ===== */
+.counter{
+    margin:40px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+#loveTimer{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* كل رقم */
+#loveTimer span{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    padding:20px 25px;
+    border-radius:20px;
+    min-width:100px;
+    text-align:center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    transition:0.3s;
+    position:relative;
+    transform: translateY(0);
+}
+
+#loveTimer span:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0,114,255,0.7);
+}
+
+#loveTimer span h2{
+    font-size:28px;
+    font-weight:600;
+    color:#ffffff;
+}
+
+#loveTimer span p{
+    font-size:13px;
+    letter-spacing:1px;
+    opacity:0.7;
+}
+
+/* ===== Button ===== */
+.love-btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:20px;
+}
+
+.love-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px rgba(0,114,255,0.7);
+}
+
+/* ===== Message Box ===== */
+.message-box{
+    margin-top:25px;
+    padding:20px;
+    width:320px;
+    min-height:100px;
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    display:none;
+    margin-left:auto;
+    margin-right:auto;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+    opacity:0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+}
+
+.message-box.show{
+    display:block;
+    opacity:1;
+    transform: translateY(0);
+}
+
+.message-box p{
+    font-size:15px;
+    line-height:1.6;
+}
+
+/* ===== Music Player ===== */
+.music-player{
+    margin-top:20px;
+    padding:20px;
+    width:320px;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    opacity:0;
+    transform: translateY(20px);
+    transition: all 1s ease;
+}
+
+.music-player.show{
+    opacity:1;
+    transform: translateY(0);
+}
+
+.music-player p{
+    margin-bottom:10px;
+    font-weight:500;
+    letter-spacing:1px;
+    opacity:0.9;
+}
+
+.music-player audio{
+    width:100%;
+    outline:none;
+    border-radius:10px;
+}
+
+/* ===== Floating Stars ===== */
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    animation: moveStars 60s linear infinite;
+    opacity:0.3;
+    top:0;
+    left:0;
+    z-index:1;
+}
+
+@keyframes moveStars{
+    from{ background-position:0 0; }
+    to{ background-position:1000px 1000px; }
+}
+
+/* ===== Floating Hearts ===== */
+@keyframes floatUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-700px); opacity:0; }
+}
+/* ===== Flip Images Container ===== */
+.image-flip-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+/* Card Base */
+.flip-card{
+    background-color: transparent;
+    width:140px;
+    height:180px;
+    perspective: 1000px;
+}
+
+.flip-card-inner{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align:center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+.flip-card-front, .flip-card-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius:50%;
+    backface-visibility: hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    transition: all 0.5s ease;
+}
+
+.flip-card-front p{
+    color:white;
+    font-weight:600;
+}
+
+.flip-card-back{
+    transform: rotateY(180deg);
+    overflow:hidden;
+}
+
+.flip-card-back img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.flip-card-back p{
+    margin-top:5px;
+    font-size:14px;
+    color:#fff;
+    font-weight:500;
+}
+
+/* Flip Effect on JS */
+.flip-card-inner.flipped{
+    transform: rotateY(180deg);
+}
+/* ===== Romantic Image Section ===== */
+
+.image-flip-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:50px;
+    margin-top:50px;
+}
+
+/* الكارت كامل */
+.flip-card{
+    width:180px;
+    text-align:center;
+}
+
+/* الدائرة */
+.flip-card-inner{
+    width:180px;
+    height:180px;
+    position:relative;
+    transform-style:preserve-3d;
+    transition: transform 0.8s ease;
+    cursor:pointer;
+}
+
+/* الوجهين */
+.flip-card-front,
+.flip-card-back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    backface-visibility:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background: linear-gradient(135deg,#ff4e8a,#8a2be2);
+    box-shadow:
+        0 0 25px rgba(255,105,180,0.5),
+        0 10px 35px rgba(0,0,0,0.6);
+}
+
+/* الوجه الأمامي */
+.flip-card-front{
+    color:white;
+    font-weight:bold;
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* الخلف */
+.flip-card-back{
+    transform:rotateY(180deg);
+    background:#111;
+}
+
+.flip-card-back img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+/* حركة التقليب */
+.flip-card-inner.flipped{
+    transform:rotateY(180deg);
+}
+
+/* ===== صندوق الاسم تحت الصورة ===== */
+
+.flip-card-back p{
+    position:relative;
+    margin-top:15px;
+}
+
+/* صندوق الاسم (هنعمله من خلال after) */
+.flip-card-inner.flipped::after{
+    content:attr(data-name);
+    display:block;
+    margin-top:210px;
+    width:180px;
+    padding:10px 0;
+    border-radius:15px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    color:#fff;
+    font-weight:600;
+    letter-spacing:1px;
+    box-shadow:
+        0 0 20px rgba(255,105,180,0.6),
+        0 5px 20px rgba(0,0,0,0.5);
+    animation:fadeName 0.6s ease forwards;
+}
+
+/* أنيميشن ظهور الاسم */
+@keyframes fadeName{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Hover احترافي */
+.flip-card:hover{
+    transform:scale(1.07);
+    transition:0.4s;
+}
